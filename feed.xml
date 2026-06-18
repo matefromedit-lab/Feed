@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-06-18 14:08">
+  <shop>
+    <name>edit mates</name>
+    <company>edit mates</company>
+    <url>https://example.com</url>
+    <currencies>
+      <currency id="UAH" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Long sleeve</category>
+      <category id="2">Sweatshirt</category>
+    </categories>
+    <offers>
+      <offer id="ed010ob" available="true">
+        <name>Long sleeve BLACK</name>
+        <price>1450</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1Apoc-YFfdEDA1M_-FfQB2jwvVN2NcoLz</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1AHlOPISg3QfMQyXawQYqC7XTJPJccUBX</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1tqr8VqIx0rB_4Z1NP38PpZ3DSnd8IC34</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1FOEFQl-fgjIlbGkr5RlTTAHcaZalVqoW</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1SEqGq9DHJDstnrqB1fQA4fWGuMkndpOz</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1ynepZVr6zqVSSLI7pv6RGGbTryqZyTa4</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1zVVEYU9SZ55t5g3RYhxN8DLcfaxZI8ZC</picture>
+        <vendor>edit mates</vendor>
+        <vendorCode>ed010ob</vendorCode>
+        <stock_quantity>10</stock_quantity>
+        <description><![CDATA[Long Sleeve Black
+
+Склад: 95% бавовна / 5% еластан
+
+Чорний — не просто базовий. Це колір, який говорить сам за себе: тихо, але чітко. М'який і дихаючий матеріал із часткою еластану добре тягнеться і зберігає форму. Оверсайз крій — для свободи руху і сучасного силуету.]]></description>
+        <param name="Колір">Чорний</param>
+        <param name="Розмір">Oversize</param>
+      </offer>
+      <offer id="ed010om" available="true">
+        <name>Long sleeve Milk</name>
+        <price>1400</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1wrxyucJLrgxcJTzAR9T8cSfTOWyZm9Z4</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1aQo7qc-2ucqYxj120oGIWrLz-hWa9VQC</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1bMs0AirWLiephHloo91ozX0Iv_kRSA4t</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1cE6yDpDgHOsC4zNecotlilcI7_b79MdV</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1EhUEJAaioduuw-A4LAc8qMFEZyOFtPV5</picture>
+        <vendor>edit mates</vendor>
+        <vendorCode>ed010om</vendorCode>
+        <stock_quantity>10</stock_quantity>
+        <description><![CDATA[Long Sleeve Milk
+Склад: 95% бавовна / 5% еластан
+Молочний — тепло і ніжно. Колір ранків і сповільнених днів. М'який, дихаючий, тягнеться без зусиль і повертається у форму. Оверсайз крій — комфорт, який видно.]]></description>
+        <param name="Колір">Молочний</param>
+        <param name="Розмір">Oversize</param>
+      </offer>
+      <offer id="ed010otd" available="true">
+        <name>Long sleeve Tye Dye</name>
+        <price>1450</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://drive.google.com/uc?export=view&amp;id=16O7_dyX2TpV0BBZjBVDXBYD3vjof1yRF</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1vAZsL7-wpNya2nvVyHNgpLtFJ1FJ0kED</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=12L_KwNY8S6M5JAKEIGoyPLdaSZTdhTCy</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1sPDIyjDXYceKFyRKwdwAHrXrKViVpVi2</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1v5GDlfDZ-rSfnTxFWID8XXeEtpsnsIS6</picture>
+        <vendor>edit mates</vendor>
+        <vendorCode>ed010otd</vendorCode>
+        <stock_quantity>10</stock_quantity>
+        <description><![CDATA[Long Sleeve Tye Dye
+Склад: 95% бавовна / 5% еластан
+Тай-дай — кожна річ унікальна. Жодного однакового принта, жодного повторення. М'який, дихаючий матеріал із еластаном тягнеться і зберігає форму. Оверсайз крій підкреслює вільний дух.]]></description>
+        <param name="Колір">Тай-дай (світлий)</param>
+        <param name="Розмір">Oversize</param>
+      </offer>
+      <offer id="ed010otd-db" available="true">
+        <name>Long sleeve TIE DYE deep-blue</name>
+        <price>1500</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1o0lElYPZjnWt5AsdUXx_vap6ju4W-zZB</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1-rmnau6MCb4jXG00B1v1ERQewzR1KLM9</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1kTNuJQvRcTKPehdWWrarBjPTopk7vQiK</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1DSCHccVvuG7oGXp7gMl-7t1XwqajtGdl</picture>
+        <vendor>edit mates</vendor>
+        <vendorCode>ed010otd-db</vendorCode>
+        <stock_quantity>10</stock_quantity>
+        <description><![CDATA[Long Sleeve Tye Dye Deep Blue
+Склад: 95% бавовна / 5% еластан
+Глибокий синій тай-дай — насичений і трохи містичний. Десь між класикою і арт-настроєм. М'який, дихаючий, добре тягнеться і тримає форму. Оверсайз крій — свобода, яку видно.]]></description>
+        <param name="Колір">Тай-дай (темний)</param>
+        <param name="Розмір">Oversize</param>
+      </offer>
+      <offer id="ed010op" available="true">
+        <name>Long sleeve PINK</name>
+        <price>1450</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://drive.google.com/uc?export=view&amp;id=13l09KRy8PnxvPl2XrwsE8Qv_7mhw3Jy1</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1aM7pmoP6AXz8OnAWzetTs0x1kxA_8G_Q</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1T9Bzkct0GCp2X4SFwoajw_-maGGVP_Nx</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1ySLXED_QNTXqMPcosF07kqIO5_xlryfs</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=17WiJdTAH4KntljSPtV9Urgj_EdX2IAh2</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1enjdLy6k1BfkvjKShHmQVHGYUasQcDKA</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=14AORpAMmGKMZJbfct8Kg4b17EEZSd5dw</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1Lv4JVmQ8mDbE04bsHrOSbsgUok3Nn3BN</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1fDOxJgVcNbZYhB5y-TwRpkfOBB7FV4v2</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1yXf3WJI_TlTOt69IeFg84psDk43uiNqi</picture>
+        <vendor>edit mates</vendor>
+        <vendorCode>ed010op</vendorCode>
+        <stock_quantity>10</stock_quantity>
+        <description><![CDATA[Long Sleeve Pink
+Склад: 95% бавовна / 5% еластан
+Рожевий — бо чому ні. М'який, як обійми, і такий же приємний до тіла. Тягнеться, дихає і тримає форму — навіть після найдовшого дня. Оверсайз крій, у якому хочеться залишатись весь день.]]></description>
+        <param name="Колір">Рожевий</param>
+        <param name="Розмір">Oversize</param>
+      </offer>
+      <offer id="ed011o" available="true">
+        <name>Sweatshirt</name>
+        <price>2200</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://drive.google.com/uc?export=view&amp;id=13RXzlvr7MqRj9ixPHCwYdVfkqKJ1o_VF</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1AqaPFnQF1ZHmOar-uAAlfccKLpdfJp9q</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1Z7hHGO087f293WeWsk2i2kMjLsKYwSjD</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=12FbAE3kPqgTS6lNq6GqyMQqGPzV2MCS1</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1zvAAfNq7IqqRjH8lMwa-lbt49u4SWzkt</picture>
+        <picture>https://drive.google.com/uc?export=view&amp;id=1yCCWfbFNKn70iMZlGezRDEnq4egBF7rX</picture>
+        <vendor>edit mates</vendor>
+        <vendorCode>ed011o</vendorCode>
+        <stock_quantity>10</stock_quantity>
+        <description><![CDATA[Sweatshirt
+
+Легкий, як улюблена футболка — але з довгим рукавом, який так і хочеться натягнути на долоні. Не гріє зайвого, просто обіймає. Оверсайз крій, у якому можна бути собою — вдома, на прогулянці, будь-де.]]></description>
+        <param name="Колір">Молочний</param>
+        <param name="Розмір">Oversize</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
